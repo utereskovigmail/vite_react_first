@@ -1,6 +1,7 @@
 // import { useState } from 'react'
 import { motion } from "framer-motion";
 import './App.css'
+import Homework from './Homework'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -84,6 +85,14 @@ function App() {
                 </div>
             </motion.div>
         </div>
+
+        <div className={"my-16"}>
+
+        </div>
+
+        <Homework />
+
+
     </div>
       // ● https://en.wikipedia.org/wiki/Bill_Gates
       //   ● https://www.gatesfoundation.org/
